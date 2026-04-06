@@ -1,0 +1,16 @@
+{
+  "model": "distilbert-base-uncased",
+  "train_samples": 50,
+  "eval_samples": 20,
+  "epochs": 1,
+  "batch_size": 8,
+  "max_seq_length": 64,
+  "accuracy": 0.45,
+  "f1": 0.2793,
+  "train_time_sec": 13.96,
+  "eval_time_sec": 1.03,
+  "total_time_sec": 18.01,
+  "mem_before_mb": 634.6,
+  "mem_after_mb": 2064.7,
+  "mem_delta_mb": 1430.1
+}

@@ -1,0 +1,6 @@
+{
+  "accuracy": 0.55,
+  "f1": 0.4692,
+  "train_time_sec": 10.88,
+  "epochs": 2
+}

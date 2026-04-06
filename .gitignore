@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.log
+node_modules/
+models/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.h5

@@ -1,0 +1,8 @@
+Model Variant,Accuracy,F1 Score,Latency (ms),Model Size (MB)
+Baseline (PyTorch),0.4500,0.2793,N/A (Grouped),268 MB (approx)
+Pruned (10%),0.4500,0.2793,70.32,268 MB (Sparse)
+Pruned (20%),0.4500,0.2793,61.91,268 MB (Sparse)
+Pruned (30%),0.4500,0.2793,65.06,268 MB (Sparse)
+Distilled Student (MLP),0.5500,0.4692,Fast (CPU),~1 MB
+ONNX (Optimized),0.4500,0.2793,46.40,255.6
+TFLite (Quantized),0.4500,0.2793,22.34,64.4
